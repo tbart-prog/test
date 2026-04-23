@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Green Edge Lawn Care</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <h1 id="companyName">Green Edge Lawn Care</h1>
+        <a href="#owner" id="ownerLink">Owner Login</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h2 id="heroTitle">Professional Landscaping With A Personal Touch</h2>
+          <p id="heroSubtitle">
+            Reliable mowing, edging, cleanups, and seasonal landscaping for homes and businesses.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h3>Our Services</h3>
+          <ul id="servicesList" class="services"></ul>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container">
+          <h3>About Us</h3>
+          <p id="aboutText"></p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h3>Recent Work</h3>
+          <div id="gallery" class="gallery"></div>
+        </div>
+      </section>
+
+      <section id="owner" class="section alt owner-section">
+        <div class="container">
+          <h3>Owner Portal</h3>
+          <p class="note">
+            This portal is for quick website edits and stores data in this browser (localStorage).
+          </p>
+
+          <div id="loginCard" class="card">
+            <h4>Login</h4>
+            <form id="loginForm">
+              <label>
+                Username
+                <input type="text" id="username" required />
+              </label>
+              <label>
+                Password
+                <input type="password" id="password" required />
+              </label>
+              <button type="submit">Login</button>
+            </form>
+            <p id="loginStatus" class="status"></p>
+          </div>
+
+          <div id="adminPanel" class="card hidden">
+            <div class="panel-header">
+              <h4>Website Controls</h4>
+              <button id="logoutBtn" class="secondary">Logout</button>
+            </div>
+
+            <label>
+              Company Name
+              <input type="text" id="editCompanyName" />
+            </label>
+
+            <label>
+              Hero Title
+              <input type="text" id="editHeroTitle" />
+            </label>
+
+            <label>
+              Hero Subtitle
+              <textarea id="editHeroSubtitle" rows="3"></textarea>
+            </label>
+
+            <label>
+              About Text / Bio
+              <textarea id="editAboutText" rows="4"></textarea>
+            </label>
+
+            <label>
+              Services (one per line)
+              <textarea id="editServices" rows="6"></textarea>
+            </label>
+
+            <div class="gallery-editor">
+              <h5>Gallery Manager</h5>
+              <p class="note">Add photos by URL or upload from your computer.</p>
+              <div class="inline-controls">
+                <input type="url" id="imageUrl" placeholder="https://example.com/photo.jpg" />
+                <button id="addImageUrlBtn" type="button">Add by URL</button>
+              </div>
+
+              <div class="inline-controls">
+                <input type="file" id="imageUpload" accept="image/*" />
+                <button id="addImageUploadBtn" type="button">Upload Image</button>
+              </div>
+
+              <div id="galleryAdminList" class="admin-gallery"></div>
+            </div>
+
+            <div class="panel-actions">
+              <button id="saveBtn" type="button">Save Changes</button>
+            </div>
+            <p id="saveStatus" class="status"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Green Edge Lawn Care</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
